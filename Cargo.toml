@@ -7,7 +7,7 @@ edition = "2021"
 authors = ["Arda Tezjon <coder@arda.im>"]
 license = "Apache-2.0"
 description = "A cookieless, transparent, auditable web analytics beacon. Counts heads, not identities."
-repository = "https://github.com/ardatezjon/pagevalue"
+repository = "https://github.com/arda-im/pagevalue"
 
 [dependencies]
 axum = "0.8"

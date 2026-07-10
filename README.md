@@ -48,7 +48,7 @@ pagevalue
 Put it behind your reverse proxy (Caddy/nginx) so `X-Forwarded-For` is set,
 and route `/pixel.gif`, `/hit`, and `/go/*` to it.
 
-Client snippet: see [pagevalue-js](../pagevalue-js) — a tiny TypeScript
+Client snippet: see [pagevalue-js](https://github.com/arda-im/pagevalue-js) — a tiny TypeScript
 client with an optional React adapter. Or roll your own: it's one image URL
 and one `sendBeacon` call.
 
