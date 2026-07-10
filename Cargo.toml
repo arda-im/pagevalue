@@ -1,0 +1,22 @@
+# © 2025 Arda Tezjon <coder@arda.im>
+
+[package]
+name = "pagevalue"
+version = "0.1.0"
+edition = "2021"
+authors = ["Arda Tezjon <coder@arda.im>"]
+license = "Apache-2.0"
+description = "A cookieless, transparent, auditable web analytics beacon. Counts heads, not identities."
+repository = "https://github.com/ardatezjon/pagevalue"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+chrono = "0.4"
+
+[profile.release]
+strip = true
+lto = true
